@@ -1,0 +1,21 @@
+description: Ultralytics YOLO11n model trained on merged/data.yaml
+author: Ultralytics
+date: "2026-11-30T19:10:09.253996+09:00"
+version: "8.4.222"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 320
+- 320
+names:
+  0: cutter
+  1: scissors
+  2: person
+args:
+  quantize: null
+channels: 3
+end2end: false

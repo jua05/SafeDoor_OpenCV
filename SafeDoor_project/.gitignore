@@ -1,0 +1,4 @@
+*.o
+safedoor
+knock_*.csv
+.env

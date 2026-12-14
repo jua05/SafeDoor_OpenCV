@@ -9,7 +9,7 @@ BASE_DIR = Path(__file__).resolve().parent
 
 
 class FaceRecognition:
-    def __init__(self, threshold=0.55):
+    def __init__(self, threshold=0.5):
         self.threshold = threshold
         self.detector = cv2.FaceDetectorYN.create(
             str(BASE_DIR / 'models/face_detection_yunet_2023mar.onnx'), '',
@@ -85,7 +85,7 @@ def draw_results(frame, results):
 def main():
     parser = argparse.ArgumentParser(description='SafeDoor registered face recognition')
     parser.add_argument('--camera', type=int, default=0)
-    parser.add_argument('--threshold', type=float, default=0.55)
+    parser.add_argument('--threshold', type=float, default=0.5)
     parser.add_argument('--image', help='Use a photo instead of webcam')
     parser.add_argument('--no-display', action='store_true', help='Photo mode: print results without a window')
     args = parser.parse_args()

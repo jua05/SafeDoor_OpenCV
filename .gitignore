@@ -1,9 +1,34 @@
+# ── Python 가상환경 (README 5-2 ③으로 다시 만듦) ──
+venv_py/
 .venv/
 __pycache__/
-models/*.onnx
-models/*.download
-test.jpg
+*.pyc
 
-registration_photos/
-face_db/
-test_result.jpg
+# ── 비밀 정보: 텔레그램 토큰 ──
+.env
+*.env
+
+# ── 개인정보: 등록 얼굴, 방문 기록 ──
+SafeDoor_OpenCV/face_db/
+SafeDoor_OpenCV/registration_photos/
+SafeDoor_project/sensor_log.txt
+*.log
+knock_*.csv
+
+# ── 다운로드 받는 얼굴 모델 (README 5-3) ──
+SafeDoor_OpenCV/models/*.onnx
+SafeDoor_OpenCV/models/*.download
+
+# ── 테스트 사진 ──
+SafeDoor_OpenCV/test.jpg
+SafeDoor_OpenCV/test_result.jpg
+
+# ── C 빌드 결과물 (make로 다시 생성) ──
+SafeDoor_project/*.o
+SafeDoor_project/*.d
+SafeDoor_project/safedoor
+
+# ── 기타 ──
+runs/
+.vscode/
+.DS_Store
